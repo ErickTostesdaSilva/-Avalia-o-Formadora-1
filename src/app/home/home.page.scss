@@ -1,0 +1,34 @@
+ion-content {
+  /* Fundo com um degradê tech */
+  --background: linear-gradient(160deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.05); /* Transparência */
+  backdrop-filter: blur(10px); /* Desfoque do fundo */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  color: white;
+  margin-top: 20px;
+}
+
+ion-card-title {
+  color: #00bfa5; /* Usando a nossa cor secundária no nome */
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+ion-card-subtitle {
+  color: #ddd;
+}
+
+img {
+  border-radius: 25px 25px 0 0;
+  filter: grayscale(20%); /* Um filtro leve na foto fica bem profissional */
+}
+
+ion-button {
+  --border-radius: 12px;
+  font-weight: 600;
+  margin-top: 20px;
+}

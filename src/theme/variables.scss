@@ -1,0 +1,18 @@
+/* Personalização do Tema do Erick */
+:root {
+  /** primary **/
+  --ion-color-primary: #6a1b9a; /* Um roxo profundo */
+  --ion-color-primary-rgb: 106, 27, 154;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #5d1887;
+  --ion-color-primary-tint: #7932a4;
+
+  /** secondary **/
+  --ion-color-secondary: #00bfa5; /* Um verde água para destacar */
+  --ion-color-secondary-rgb: 0, 191, 165;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #00a891;
+  --ion-color-secondary-tint: #1ad3bc;
+}
